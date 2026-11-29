@@ -3,8 +3,15 @@ dist/
 .env*
 !.env.example
 
-# Local credentials and private keys
 *.pem
 *.key
 *.p12
 *.pfx
+
+.venv/
+venv/
+
+.env
+
+__pycache__/
+*.pyc

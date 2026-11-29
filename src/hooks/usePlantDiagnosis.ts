@@ -9,7 +9,7 @@ export const reportKey = ['herbarium-report'] as const;
 export function usePlantDiagnosis() {
   return useMutation<ReportDiagnosis, Error, DiagnosisRequest>({
     mutationFn: ({ specimen, file }: DiagnosisRequest) =>
-      apiBaseUrl && file ? diagnosePlant(file) : previewDiagnosis(specimen),
+      apiBaseUrl && file ? diagnosePlant(file, specimen) : previewDiagnosis(specimen),
     retry: false,
     gcTime: 0,
   });
